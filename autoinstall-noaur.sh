@@ -18,9 +18,11 @@ cat<<"EOF"
 Copying every configs
 EOF
 
-cp -r fastfetch ~/.config
-cp -r i3 ~/.config
 cp -r dunst ~/.config
+cp -r fastfetch ~/.config
+cp -r fish ~/.config
+cp -r i3 ~/.config
+cp -r kitty ~/.config
 cp -r waybar ~/.config
 cp -r xfce4 ~/.config
 
