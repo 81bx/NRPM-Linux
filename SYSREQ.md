@@ -1,6 +1,6 @@
 ### System requirements:
 
-| Install type | - - - - - | CPU | - - - - - - - - | RAM | - - - - - - | Space |
+| Install type | - - - - - | CPU | - - - - - - - | RAM | - - - - - - | Space |
 
 | **NRPM Desktop** | Must have 1Ghz | 2GB min | Must have 20GB disk min |
 
