@@ -115,14 +115,6 @@ If you want lite packages, type this:
 
 `sh litepackages.sh`
 
-If you want normal packages with Cinnamon Desktop, type this:
-
-`sh normalpackages-cinnamon.sh`
-
-If you want lite packages with Cinnamon Desktop, type this:
-
-`sh litepackages-cinnamon.sh`
-
 Next, type 'cd airootfs' and do this (as root):
 
 `cp -r etc / && cp -r usr /`
@@ -158,6 +150,44 @@ Then type these (on your home folder):
 `cp -r waybar ~/.config`
 
 `cp -r xfce4 ~/.config`
+
+--------- OR ---------
+
+If you want normal packages with Cinnamon Desktop, type this:
+
+`sh normalpackages-cinnamon.sh`
+
+If you want lite packages with Cinnamon Desktop, type this:
+
+`sh litepackages-cinnamon.sh`
+
+Next, type 'cd airootfs' and do this (as root):
+
+`cp -r etc / && cp -r usr /`
+
+ℹ️Before doing next step, remove `NRPM-Linux` folder on root (/)
+
+`rm -rf /NRPM-Linux`
+
+And then, type `su - [USERNAME]`
+
+ℹ️Replace `[USERNAME]` to put your user you just created.
+
+Once you in as a user, you must clone `NRPM-Linux` again:
+
+`git clone https://github.com/81bx/NRPM-Linux`
+
+Then type these (on your home folder):
+
+`mkdir ~/.config`
+
+`cd ~/NRPM-Linux/airootfs/config/`
+
+`cp -r fastfetch ~/.config`
+
+`cp -r fish ~/.config`
+
+`cp -r kitty ~/.config`
 
 ----------------------
 
