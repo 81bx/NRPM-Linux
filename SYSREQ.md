@@ -1,6 +1,6 @@
 ### System requirements:
 
-| Install type | CPU | RAM | Space |
+  | Install type |     | CPU |         | RAM |       | Space |
 
 |-----------|---------|---------------|
 
