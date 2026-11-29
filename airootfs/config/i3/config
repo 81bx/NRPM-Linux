@@ -10,6 +10,8 @@ font pango:monospace 8
 # text rendering and scalability on retina/hidpi displays (thanks to pango).
 #font pango:DejaVu Sans Mono 8
 
+exec --no-startup-id dex --autostart --environment i3
+
 # NRPM Desktop welcome startup
 exec --no-startup-id "i3-nagbar -p -m 'Welcome to NRPM Linux, A full Arch-based with NRPM Desktop! (please disable the welcome message on $HOME/.config/i3/config)' -B 'Okay!' 'pkill i3-nagbar'"
 # Disable the welcome startup if found annoying till next login. It's on by default
@@ -20,7 +22,6 @@ exec --no-startup-id blueman-applet
 exec --no-startup-id dunst
 exec --no-startup-id nm-applet
 exec --no-startup-id xfce4-panel
-exec --no-startup-id dex --autostart --environment i3
 exec --no-startup-id swaybg -i '/home/b81x/Projects/PREVIEWS/Screenshot_2026-11-29_11-33-05.png
 
 # Use pactl to adjust volume in PulseAudio.
