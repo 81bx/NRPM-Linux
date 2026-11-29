@@ -55,6 +55,18 @@ Follow these steps on chroot:
 
 [Source (autoinstall-without-gaming-and-other.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-without-gaming-and-other.sh)
 
+With Cinnamon Desktop version:
+
+[Source (autoinstall-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon.sh)
+
+[Source (autoinstall-cinnamon-noaur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-noaur.sh)
+
+[Source (autoinstall-cinnamon-no-nvidia.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-no-nvidia.sh)
+
+[Source (autoinstall-cinnamon-no-nvidia-and-aur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-no-nvidia-and-aur.sh)
+
+[Source (autoinstall-cinnamon-without-gaming-and-other.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-without-gaming-and-other.sh)
+
 ----------------------
 
 # 👌Go with without autoinstall.sh
@@ -69,7 +81,11 @@ If installed, type `git clone https://github.com/81bx/NRPM-Linux`
 
 If cloned, type `cd NRPM-Linux`, here are these sctipts:
 
+[Source (litepackages-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/litepackages-cinnamon.sh)
+
 [Source (litepackages.sh)](https://github.com/81bx/NRPM-Linux/blob/main/litepackages.sh)
+
+[Source (normalpackages-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/normalpackages-cinnamon.sh)
 
 [Source (normalpackages.sh)](https://github.com/81bx/NRPM-Linux/blob/main/normalpackages.sh)
 
@@ -80,6 +96,14 @@ If you want normal packages, type this:
 If you want lite packages, type this:
 
 `sh litepackages.sh`
+
+If you want normal packages with Cinnamon Desktop, type this:
+
+`sh normalpackages-cinnamon.sh`
+
+If you want lite packages with Cinnamon Desktop, type this:
+
+`sh litepackages-cinnamon.sh`
 
 Next, type 'cd airootfs' and do this (as root):
 
