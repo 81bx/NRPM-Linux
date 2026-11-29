@@ -15,12 +15,13 @@ exec --no-startup-id "i3-nagbar -p -m 'Welcome to NRPM Linux, A full Arch-based 
 # Disable the welcome startup if found annoying till next login. It's on by default
 
 # NRPM Desktop new startup
-exec --no-startup-id dunst
+exec --no-startup-id waybar
 exec --no-startup-id blueman-applet
+exec --no-startup-id dunst
 exec --no-startup-id nm-applet
 exec --no-startup-id xfce4-panel
 exec --no-startup-id dex --autostart --environment i3
-exec --no-startup-id swaybg -i '/usr/share/hinnkaDE/Wallpaper.png'
+exec --no-startup-id swaybg -i '/home/b81x/Projects/PREVIEWS/Screenshot_2026-11-29_11-33-05.png
 
 # Use pactl to adjust volume in PulseAudio.
 set $refresh_i3status killall -SIGUSR1 i3status
