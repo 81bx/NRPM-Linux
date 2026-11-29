@@ -107,7 +107,11 @@ Then type these (on your home folder):
 
 `cp -r fastfetch ~/.config`
 
+`cp -r fish ~/.config`
+
 `cp -r i3 ~/.config`
+
+`cp -r kitty ~/.config`
 
 `cp -r waybar ~/.config`
 
@@ -139,13 +143,7 @@ To install it:
 
 # 💫AUR install (optional)
 
-If you want to install AUR, type this:
-
-`su - [USERNAME]`
-
-ℹ️Replace `[USERNAME]` to put your user you just created.
-
-`cd NRPM-Linux`
+If you want to install AUR:
 
 `sh yayaur.sh`
 
