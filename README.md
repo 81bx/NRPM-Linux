@@ -57,6 +57,24 @@ Follow these steps on chroot:
 
 With Cinnamon Desktop version:
 
+`sh autoinstall-cinnamon.sh`
+
+ℹ️Or you can run autoinstall without AUR installing
+
+`sh autoinstall-cinnamon-noaur.sh`
+
+ℹ️For non-NVIDIA computers:
+
+`sh autoinstall-cinnamon-no-nvidia.sh`
+
+ℹ️For non-NVIDIA computers (without AUR):
+
+`sh autoinstall-cinnamon-no-nvidia-and-aur.sh`
+
+ℹ️If you don't want gaming and other packages for using for normal (if you have a non-NVIDIA computers):
+
+`sh autoinstall-cinnamon-without-gaming-and-other.sh`
+
 [Source (autoinstall-cinnamon.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon.sh)
 
 [Source (autoinstall-cinnamon-noaur.sh)](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-noaur.sh)
