@@ -2,13 +2,13 @@
 
 ## NRPM Linux is the only way to use Arch Linux | Free, installation script out-of-the-box, Free source, Trusted for everyone.
 
-ℹ️See [system requirements](https://github.com/81bx/NRPM-Linux/blob/main/SYSREQ.md) before install
-
 ### 👌Getting started for the installation
 
 ℹ️This is for fresh installed Arch Linux system and must be a chroot
 
 ℹ️You now can switch from existing Arch LInux to NRPM Linux without even reinstalling Arch Linux just for this
+
+ℹ️See [system requirements](https://github.com/81bx/NRPM-Linux/blob/main/SYSREQ.md) before install
 
 ----------------------
 
