@@ -1,6 +1,4 @@
-#####################
-#NRPM Desktop Config#
-#####################
+# NRPM Desktop Config
 
 set $mod Mod4
 
@@ -135,8 +133,8 @@ bindsym $mod+Shift+0 move container to workspace number $ws10
 bindsym $mod+Shift+c reload
 # restart NRPM Desktop inplace (preserves your layout/session, can be used to upgrade NRPM Desktop)
 bindsym $mod+Shift+r restart
-# exit NRPM Desktop (logs you out of your Wayland session)
-bindsym $mod+Shift+e exec "i3-nagbar -p -m 'Do you really want to exit NRPM Desktop? This will end your Wayland session and all your apps will be closed if you saved.' -B 'Yes' 'pkill xfce4-panel && pkill sway'"
+# Power off the device
+bindsym $mod+Shift+e exec "i3-nagbar -p -m 'Do you really want to shut the device off? All your apps will be closed if you saved.' -B 'Yes' 'poweroff'"
 
 # resize window (you can also use the mouse for that)
 mode "resize" {
