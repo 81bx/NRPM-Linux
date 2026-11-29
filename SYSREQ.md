@@ -8,6 +8,6 @@
 
 ### Recommend:
 
-| Install type | - - - - - - - - - - - - - - - - - - - - - - - - - - - | CPU | - - - - - - - - - - - - - - | RAM | - - - - - - - - - - - - - - - - - - - - - - - - - - | Space |
+| Install type | - - - - - - - - - - - - - - - - - - - - - - - - - - - | CPU | - - - - - - - - - - - - - - | RAM | - - - - - - - - - - - - - - - - - - - - - | Space |
 
 | **Cinnamon Desktop or NRPM Desktop** | Must have 1Ghz | 2GB min or 4GB+ recommended | Must have 30GB+ disk |
