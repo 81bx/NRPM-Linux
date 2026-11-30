@@ -3,6 +3,7 @@
 ### Minimal:
 
 | Install type |
+
 **NRPM Desktop**
 
 | CPU |
