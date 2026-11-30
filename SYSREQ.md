@@ -8,6 +8,9 @@
 | CPU |
 Must have 1Ghz
 
+| GPU |
+Only AMD/Intel
+
 | RAM |
 2GB min
 
@@ -21,6 +24,9 @@ Must have 30GB+ disk
 
 | CPU |
 Must have 1Ghz
+
+| GPU |
+AMD/Intel + NVIDIA
 
 | RAM |
 2GB min or 4GB+ recommended
