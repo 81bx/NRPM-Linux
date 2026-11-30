@@ -17,7 +17,7 @@ Must have 30GB+ disk
 ### Recommend:
 
 | Install type |
-**Cinnamon Desktop or NRPM Desktop**
+**Cinnamon Desktop** or **NRPM Desktop**
 
 | CPU |
 Must have 1Ghz
