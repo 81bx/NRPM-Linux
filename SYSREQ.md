@@ -2,12 +2,28 @@
 
 ### Minimal:
 
-| Install type | - - - - - | CPU | - - - - - | RAM | - - - - - - - | Space |
+| Install type |
+**NRPM Desktop**
 
-| **NRPM Desktop** | Must have 1Ghz | 2GB min | Must have 30GB disk min |
+| CPU |
+Must have 1Ghz
+
+| RAM |
+2GB min
+
+| Disk |
+Must have 30GB+ disk
 
 ### Recommend:
 
-| Install type | - - - - - - - - - - - - - - - - - - - - - - - - - - | CPU | - - - - - - - - - - - - - - | RAM | - - - - - - - - - - - - - - - - | Space |
+| Install type |
+**Cinnamon Desktop or NRPM Desktop**
 
-| **Cinnamon Desktop or NRPM Desktop** | Must have 1Ghz | 2GB min or 4GB+ recommended | Must have 30GB+ disk |
+| CPU |
+Must have 1Ghz
+
+| RAM |
+2GB min or 4GB+ recommended
+
+| Disk |
+Must have 30GB+ disk
