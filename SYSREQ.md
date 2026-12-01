@@ -12,7 +12,7 @@ Must have 1Ghz
 Only AMD/Intel
 
 | RAM |
-2GB min
+2GB
 
 | Disk |
 Must have 30GB+ disk
@@ -29,7 +29,7 @@ Must have 1Ghz
 AMD/Intel + NVIDIA
 
 | RAM |
-2GB min or 4GB+ recommended
+4GB+
 
 | Disk |
 Must have 30GB+ disk
