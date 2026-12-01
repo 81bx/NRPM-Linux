@@ -3,7 +3,7 @@
 ### Minimal:
 
 | Install type |
-**NRPM Desktop**
+**Cinnamon Desktop** or **NRPM Desktop**
 
 | CPU |
 Must have 1Ghz
