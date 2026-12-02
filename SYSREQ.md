@@ -1,6 +1,6 @@
 ### System requirements:
 
-### Minimal:
+### ⚠️ Minimal (may slow):
 
 | Install type |
 **Cinnamon Desktop** or **NRPM Desktop**
@@ -23,7 +23,7 @@ Or
 | Disk |
 Must have 30GB+ disk
 
-### Recommend:
+### ✅ Recommend:
 
 | Install type |
 **Cinnamon Desktop** or **NRPM Desktop**
