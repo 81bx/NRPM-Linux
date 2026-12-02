@@ -11,6 +11,12 @@ Must have 1Ghz
 | GPU |
 Only AMD/Intel
 
+ℹ️ Use non-NVIDIA version of autoinstall.sh (autoinstall-no-nvidia.sh or autoinstall-cinnamon-no-nvidia.sh)
+
+Or
+
+ℹ️ Use non-NVIDIA version of gamingpackages.sh (gamingpackages-no-nvidia.sh) (if optional)
+
 | RAM |
 2GB
 
