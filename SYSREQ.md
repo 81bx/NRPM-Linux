@@ -34,7 +34,7 @@ Must have 1Ghz
 | GPU |
 AMD/Intel + NVIDIA
 
-ℹ️ Use non-NVIDIA version of autoinstall.sh ([autoinstall-no-nvidia.sh]https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-no-nvidia.sh) or [autoinstall-cinnamon-no-nvidia.sh](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-no-nvidia.sh)) if you don't have NVIDIA GPU
+ℹ️ Use non-NVIDIA version of autoinstall.sh ([autoinstall-no-nvidia.sh](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-no-nvidia.sh) or [autoinstall-cinnamon-no-nvidia.sh](https://github.com/81bx/NRPM-Linux/blob/main/autoinstall-cinnamon-no-nvidia.sh)) if you don't have NVIDIA GPU
 
 Or
 
