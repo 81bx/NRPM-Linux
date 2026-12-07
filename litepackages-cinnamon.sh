@@ -16,7 +16,7 @@ cat<<"EOF"
 
 EOF
 
-sudo pacman -Sy --needed --noconfirm dex nano distrobox xorg blueman bluez base-devel git librewolf fastfetch flatpak pavucontrol pipewire cinnamon kitty xdg-desktop-portal-wlr dunst gvfs udisks2 sddm network-manager-applet networkmanager mousepad
+sudo pacman -Sy --needed --noconfirm fish dex nano distrobox xorg blueman bluez base-devel git librewolf fastfetch flatpak pavucontrol pipewire cinnamon kitty xdg-desktop-portal-wlr dunst gvfs udisks2 sddm network-manager-applet networkmanager mousepad
 
 cat<<"EOF"
 
