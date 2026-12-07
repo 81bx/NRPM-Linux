@@ -34,7 +34,7 @@ cat<<"EOF"
 + Installing all packages
 EOF
 
-sudo pacman -Sy --needed --noconfirm prismlauncher steam wine wine-gecko wine-mono winetricks mesa vulkan-intel vulkan-radeon vulkan-driver nvidia-open-dkms nvidia-utils lib32-nvidia-utils nvidia-settings opencl-nvidia lib32-opencl-nvidia egl-wayland blueman bluez dex xorg nano pipewire cinnamon kitty xdg-desktop-portal-wlr gvfs udisks2 sddm network-manager-applet networkmanager mousepad base-devel git librewolf flatpak fastfetch gimp signal-desktop vlc
+sudo pacman -Sy --needed --noconfirm fish prismlauncher steam wine wine-gecko wine-mono winetricks mesa vulkan-intel vulkan-radeon vulkan-driver nvidia-open-dkms nvidia-utils lib32-nvidia-utils nvidia-settings opencl-nvidia lib32-opencl-nvidia egl-wayland blueman bluez dex xorg nano pipewire cinnamon kitty xdg-desktop-portal-wlr gvfs udisks2 sddm network-manager-applet networkmanager mousepad base-devel git librewolf flatpak fastfetch gimp signal-desktop vlc
 
 cat<<"EOF"
 + systemctl enable bluetooth
