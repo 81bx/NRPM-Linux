@@ -1,6 +1,12 @@
 #!root
 
 cat<<"EOF"
++ Installing Go package
+EOF
+
+sudo pacman -S go
+
+cat<<"EOF"
 + Installing AUR (yay)
 EOF
 
