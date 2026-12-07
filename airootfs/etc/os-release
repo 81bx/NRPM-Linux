@@ -1,6 +1,6 @@
-NAME="NRPM Linux (hinnkaDistro)"
+NAME="NRPM Linux"
 PRETTY_NAME="NRPM Linux"
-ID=nrpmlinux
-ID_LIKE=hinnka arch
-BUILD_ID=rolling
-LOGO=/usr/local/acsii.txt
+ID="nrpmlinux"
+ID_LIKE="hinnka arch"
+BUILD_ID="rolling"
+LOGO="/usr/share/ascii.txt"
