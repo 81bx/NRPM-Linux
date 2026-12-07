@@ -34,7 +34,7 @@ cat<<"EOF"
 + Installing all packages without gaming and others
 EOF
 
-sudo pacman -Sy --needed --noconfirm blueman bluez dex xorg nano pipewire cinnamon kitty xdg-desktop-portal-wlr gvfs udisks2 sddm network-manager-applet networkmanager mousepad base-devel git librewolf flatpak fastfetch gimp signal-desktop vlc
+sudo pacman -Sy --needed --noconfirm fish blueman bluez dex xorg nano pipewire cinnamon kitty xdg-desktop-portal-wlr gvfs udisks2 sddm network-manager-applet networkmanager mousepad base-devel git librewolf flatpak fastfetch gimp signal-desktop vlc
 
 cat<<"EOF"
 + systemctl enable bluetooth
