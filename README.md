@@ -6,7 +6,7 @@
 
 ### 👌Getting started for the installation
 
-ℹ️For testing mode: [click this](https://github.com/NRPM-Linux/NRPM-Linux-Testing-mode)
+ℹ️For testing mode (aka forked): [click this](https://github.com/NRPM-Linux/NRPM-Linux-Testing-mode)
 
 ℹ️This is for fresh installed Arch Linux system and must be a chroot
 
